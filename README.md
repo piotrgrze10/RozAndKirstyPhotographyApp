@@ -1,3 +1,7 @@
+# Demo
+
+[![Demo Video](https://img.youtube.com/vi/t3aBfo49Wwc/maxresdefault.jpg)](https://www.youtube.com/watch?v=t3aBfo49Wwc)
+
 # Photo App
 
 School photography management system built for Roz & Kristy Photography.
@@ -107,4 +111,5 @@ Testing: Jest for backend, Playwright for frontend E2E
 ## License
 
 Educational project.
+
 
